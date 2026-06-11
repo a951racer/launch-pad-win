@@ -13,6 +13,10 @@ obj/
 x64/
 x86/
 
+## Publish output
+publish/
+publish-standalone/
+
 ## NuGet
 **/packages/*
 *.nupkg
