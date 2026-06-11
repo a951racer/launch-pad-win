@@ -1,0 +1,19 @@
+{
+  "apps": [
+    {
+      "name": "Google",
+      "url": "https://www.google.com",
+      "thumbnail": "thumbnails/google.png"
+    },
+    {
+      "name": "GitHub",
+      "url": "https://github.com",
+      "thumbnail": "thumbnails/github.png"
+    },
+    {
+      "name": "YouTube",
+      "url": "https://www.youtube.com",
+      "thumbnail": "thumbnails/youtube.png"
+    }
+  ]
+}
